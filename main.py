@@ -1,11 +1,8 @@
-# avec sys.argv on peut lire la ligne de commande
+
+
+# main.py v1
 import sys
+from fibonacci import fibo_cached
 
-# on importe le module de calcul
-from fibonacci import fibo
-
-# acquisition du paramètre à partir de la ligne de commande
 n = int(sys.argv[1])
-
-# calcul et affichage
-print(f"fibo({n}) = {fibo(n)}")
+print(f"fibo_cached({n}) = {fibo_cached(n)}")
